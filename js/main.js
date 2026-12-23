@@ -164,7 +164,7 @@
     var prefijo = (t.match(/^[^\d]*/) || [''])[0];
     var cuerpo = t.slice(prefijo.length);
     var dec = cuerpo.indexOf(',') >= 0 ? (cuerpo.split(',')[1] || '').length : 0;
-    var agrupar = cuerpo.split(',')[0].indexOf('.') >= 0; // "2009" sin punto no lleva separador; "5.000" sí
+    var agrupar = cuerpo.split(',')[0].indexOf('.') >= 0; // "2011" sin punto no lleva separador; "5.000" sí
     var destino = parseFloat(cuerpo.replace(/\./g, '').replace(',', '.'));
     if (isNaN(destino)) return;
     var ini = null, dur = 1300;
